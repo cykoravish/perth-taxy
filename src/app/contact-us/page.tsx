@@ -55,7 +55,7 @@ export default function ContactPage() {
             style={{ minHeight: "420px" }}
           >
             <img
-              src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/silver-taxi-service-sydney-about.jpg"
+             src="/images/about/about-team.webp"
               alt="Silver Taxi Sydney"
               className="w-full h-full object-cover object-top absolute inset-0"
               onError={(e) => {
@@ -105,7 +105,7 @@ export default function ContactPage() {
               {/* Phone with flag */}
               <div className="flex border border-gray-500 focus-within:border-gray-300">
                 <div className="flex items-center gap-1 px-3 border-r border-gray-500 bg-transparent">
-                  <span className="text-base">🇮🇳</span>
+                  <span className="text-base">🇦🇺</span>
                   <svg
                     className="w-3 h-3 text-gray-400"
                     fill="none"

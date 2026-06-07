@@ -34,9 +34,7 @@ export default function AboutContentSection() {
         {/* Right car images */}
         <div className="w-full md:w-[320px] flex-shrink-0 flex flex-col gap-3">
           {[
-            "/images/fleet/sedan-1.webp",
-            "/images/fleet/maxi7-1.webp",
-            "/images/fleet/maxi12-1.webp",
+            "/images/about/maxi-cabs.webp",
           ].map((src, i) => (
             <img
               key={i}

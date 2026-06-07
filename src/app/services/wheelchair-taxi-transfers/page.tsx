@@ -26,8 +26,7 @@ export default function WheelchairTaxiPage() {
       {/* Hero */}
       <section
         className="relative min-h-[420px] flex items-center bg-cover bg-center"
-        style={{ backgroundImage: "url('https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/wheelchair-taxi-silver-taxi-service-sydney.jpg')" }}
-      >
+style={{ backgroundImage: "url('/images/services/hero-wheelchair.webp')" }}      >
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-16 flex flex-col md:flex-row items-center justify-between gap-8 py-12">
           <h1 className="text-white text-2xl md:text-4xl font-bold leading-snug">
@@ -47,7 +46,7 @@ export default function WheelchairTaxiPage() {
             </p>
           </div>
           <div className="w-full md:w-[260px] flex-shrink-0">
-            <img src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/wheelchair-taxi-accessible-silver-taxi-service-sydney.jpg" alt="Wheelchair Taxi"
+            <img src="/images/services/hero-wheelchair.webp" alt="Wheelchair Taxi"
               className="w-full object-cover rounded"
               onError={(e) => { e.currentTarget.src = "https://placehold.co/260x280/eeeeee/888888?text=Wheelchair+Taxi"; }} />
           </div>
@@ -69,7 +68,7 @@ export default function WheelchairTaxiPage() {
           {/* Wheelchair type card */}
           <div className="w-full md:w-[240px] flex-shrink-0 border border-gray-200 bg-white p-4 text-center">
             <h3 className="text-sm font-bold text-gray-800 mb-3">Types Of Wheelchair</h3>
-            <img src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/manual-wheelchair-silver-taxi-service-sydney.jpg" alt="Manual Wheelchair"
+            <img src="/images/services/wheelchair-manual.webp" alt="Manual Wheelchair"
               className="w-full object-contain mb-2 rounded"
               onError={(e) => { e.currentTarget.src = "https://placehold.co/200x160/eeeeee/888888?text=Manual+Wheelchair"; }} />
             <p className="text-sm font-medium text-gray-700 mb-3">Manual Wheelchair</p>

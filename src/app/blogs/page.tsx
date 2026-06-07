@@ -9,10 +9,8 @@ const blogs = [
     excerpt:
       "Book a Taxi for Family-Friendly Activities with Perth Taxi Service...",
     date: "October 31, 2023",
-    image:
-      "https://silvertaxiservicesydney.com/wp-content/uploads/2023/10/book-a-taxi-for-family-friendly-activities-with-silver-taxi-service.jpg",
-    thumbnail:
-      "https://silvertaxiservicesydney.com/wp-content/uploads/2023/10/book-a-taxi-for-family-friendly-activities-with-silver-taxi-service-1.jpg",
+    image: "/images/blog/family-activities.webp",
+    thumbnail: "/images/blog/family-activities.webp",
   },
 ];
 

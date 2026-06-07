@@ -20,7 +20,7 @@ export default function BabySeatTaxiPage() {
       {/* Hero */}
       <section
         className="relative min-h-[420px] flex items-center bg-cover bg-center"
-        style={{ backgroundImage: "url('https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/baby-seat-taxi-silver-taxi-service-sydney.jpg')" }}
+       style={{ backgroundImage: "url('/images/services/hero-babyseat.webp')" }}
       >
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-16 flex flex-col md:flex-row items-center justify-between gap-8 py-12">
@@ -45,7 +45,7 @@ export default function BabySeatTaxiPage() {
             </div>
           </div>
           <div className="w-full md:w-[200px] flex-shrink-0">
-            <img src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/baby-seat-silver-taxi-service-sydney.png" alt="Baby Seat"
+            <img src="/images/services/babyseat-free.webp" alt="Baby Seat"
               className="w-full object-contain"
               onError={(e) => { e.currentTarget.src = "https://placehold.co/200x200/eeeeee/888888?text=Baby+Seat"; }} />
           </div>
@@ -68,7 +68,7 @@ export default function BabySeatTaxiPage() {
             </p>
           </div>
           <div className="w-full md:w-[260px] flex-shrink-0">
-            <img src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/baby-seat-taxi-free-silver-taxi-service-sydney.jpg" alt="Free Baby Seat"
+            <img src="/images/services/babyseat-free.webp" alt="Free Baby Seat"
               className="w-full object-contain rounded"
               onError={(e) => { e.currentTarget.src = "https://placehold.co/260x300/eeeeee/888888?text=Baby+Seat+Taxi"; }} />
           </div>
@@ -88,7 +88,7 @@ export default function BabySeatTaxiPage() {
             </p>
           </div>
           <div className="w-full md:w-[200px] flex-shrink-0">
-            <img src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/baby-seat-booster-silver-taxi-service-sydney.png" alt="Booster Seat"
+            <img src="/images/services/babyseat-booster.webp" alt="Booster Seat"
               className="w-full object-contain"
               onError={(e) => { e.currentTarget.src = "https://placehold.co/200x220/eeeeee/888888?text=Booster+Seat"; }} />
           </div>
@@ -99,7 +99,7 @@ export default function BabySeatTaxiPage() {
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8 items-start">
           <div className="w-full md:w-[200px] flex-shrink-0">
-            <img src="https://silvertaxiservicesydney.com/wp-content/uploads/2022/10/baby-seat-capsule-silver-taxi-service-sydney.png" alt="Baby Capsule"
+            <img src="/images/services/babyseat-capsule.webp" alt="Baby Capsule"
               className="w-full object-contain"
               onError={(e) => { e.currentTarget.src = "https://placehold.co/200x220/eeeeee/888888?text=Baby+Capsule"; }} />
           </div>

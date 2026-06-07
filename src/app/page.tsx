@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <HeroSection />
       <AboutSection />
-      <ServicesSection />
+      <ServicesSection /> 
       <FleetSection />
       <HowToBookSection />
       <WhyChooseUsSection />
