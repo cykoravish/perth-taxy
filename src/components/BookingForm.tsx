@@ -8,7 +8,8 @@ export default function BookingForm() {
     business: false, pickup: "", destination: "", pickupDate: "", pickupTime: "",
     passengers: "", bags: "", vehicle: "", tripType: "", instructions: "",
   });
-  const handle = (e) => {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const handle = (e:any) => {
     const { name, value, type, checked } = e.target;
     setForm((p) => ({ ...p, [name]: type === "checkbox" ? checked : value }));
   };

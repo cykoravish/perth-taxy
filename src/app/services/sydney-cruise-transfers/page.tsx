@@ -86,7 +86,7 @@ export default function CruiseTransfersPage() {
             Taking a cruise from Cruise Ship Terminal Sydney should be an enjoyable experience, and at Perth Taxi Service, we work hard to make sure that your trip is both reasonably priced and satisfying. Our dedication is to offer affordable, first-rate transport services so you can spend your money on the things that really count.
           </p>
           <p className="text-sm text-gray-600 leading-relaxed mb-5 text-center">
-            Our pricing policy is centred on transparency, so there's no need to worry about unexpected expenses or hidden fees. Because we know that dependability shouldn't be sacrificed for affordability, Perth Taxi Service is the ideal option for tourists looking to strike a balance between budget and high-quality service.
+            Our pricing policy is centred on transparency, so there&apos; s no need to worry about unexpected expenses or hidden fees. Because we know that dependability shouldn&apos; t be sacrificed for affordability, Perth Taxi Service is the ideal option for tourists looking to strike a balance between budget and high-quality service.
           </p>
           <div className="flex justify-center gap-3">
             <a href="#booknow" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">BOOK NOW</a>
@@ -100,7 +100,7 @@ export default function CruiseTransfersPage() {
         <div className="max-w-5xl mx-auto border border-gray-200 p-6">
           <h2 className="text-lg font-bold text-gray-900 mb-3 text-center">International Cruise Terminal Sydney</h2>
           <p className="text-sm text-gray-600 leading-relaxed mb-3 text-center">
-            The International Cruise Terminal Sydney invites travellers to set off on international ships, serving as a doorway to a world of marine discovery. Situated within Sydney's dynamic urban landscape, this terminal serves as a thriving centre for global cruise operations, housing a wide range of cruise lines prepared to take passengers to far-off places.
+            The International Cruise Terminal Sydney invites travellers to set off on international ships, serving as a doorway to a world of marine discovery. Situated within Sydney&apos; s dynamic urban landscape, this terminal serves as a thriving centre for global cruise operations, housing a wide range of cruise lines prepared to take passengers to far-off places.
           </p>
           <p className="text-sm text-gray-600 leading-relaxed text-center">
             When it comes to the complex work of planning transportation for international cruise departures and arrivals, Perth Taxi Service emerges as a reliable partner for a stress-free trip. Our services available at Cruise Port Sydney Australia guarantee that guests will experience dependability, expertise, and a dash of elegance from the minute they land. So, book your taxi now!

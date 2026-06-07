@@ -120,7 +120,7 @@ export default function AirportTransfersPage() {
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-3">When to Book a Taxi Sydney Airport</h2>
-          <p className="text-sm text-gray-600 mb-3">With careful consideration of your preferences and travel dates, booking a taxi Sydney Airport is the best. Though transporting to the airport can be a hassle, booking a silver Taxi Sydney relieves you of stress and offers a peaceful journey. If you're heading to the sydney airport, Perth Taxi Sydney is an impeccable choice. It is mandatory to book a Perth Taxi Airport during the following scenarios:</p>
+          <p className="text-sm text-gray-600 mb-3">With careful consideration of your preferences and travel dates, booking a taxi Sydney Airport is the best. Though transporting to the airport can be a hassle, booking a silver Taxi Sydney relieves you of stress and offers a peaceful journey. If you&apos; re heading to the sydney airport, Perth Taxi Sydney is an impeccable choice. It is mandatory to book a Perth Taxi Airport during the following scenarios:</p>
           <ul className="flex flex-col gap-2 mb-5 text-sm text-gray-600 list-none">
             {["During time-sensitive appointments such as business meetings or events and flight departures. Booking in advance is better, rather than booking a last-minute taxi, as advance reservations are recommended.",
               "Book Taxis during peak hours such as weekends, holidays, and major events in Sydney. Booking a taxi ahead of time is recommended as the demand for taxis rises during peak seasons and holidays.",
@@ -142,7 +142,7 @@ export default function AirportTransfersPage() {
         <div className="max-w-5xl mx-auto flex flex-col gap-8">
           <div>
             <h2 className="text-lg font-bold text-gray-900 mb-2">About Sydney City Airport</h2>
-            <p className="text-sm text-gray-600 leading-relaxed">Sydney City Airport is also described as Sydney Kingsford Smith International Airport. The airport is a primary international airport and the busiest airport in Sydney. The Sydney City Airport is a most important in Asia-Pacific and serves as an international gateway to Australia. Terminal One serves as the international terminal, and terminal two and three serves as domestic terminals. However, the Sydney city Airport plays a crucial role in Australia's industry and services as an economic powerhouse at the centre of Australia.</p>
+            <p className="text-sm text-gray-600 leading-relaxed">Sydney City Airport is also described as Sydney Kingsford Smith International Airport. The airport is a primary international airport and the busiest airport in Sydney. The Sydney City Airport is a most important in Asia-Pacific and serves as an international gateway to Australia. Terminal One serves as the international terminal, and terminal two and three serves as domestic terminals. However, the Sydney city Airport plays a crucial role in Australia&apos; s industry and services as an economic powerhouse at the centre of Australia.</p>
           </div>
           <div>
             <h2 className="text-lg font-bold text-gray-900 mb-2">Airport taxi Sydney for Corporates</h2>

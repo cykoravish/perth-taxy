@@ -95,7 +95,7 @@ export default function WheelchairTaxiPage() {
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-2">Benefits Of Booking Wheelchair Taxi With Us.</h2>
-          <p className="text-sm text-gray-500 mb-5">If you're booking a wheelchair taxi with Perth Taxi, enjoy the innumerable benefits.</p>
+          <p className="text-sm text-gray-500 mb-5">If you&apos; re booking a wheelchair taxi with Perth Taxi, enjoy the innumerable benefits.</p>
           <div className="flex flex-col gap-3">
             {benefits.map((b) => (
               <div key={b.title} className="flex items-start gap-2 text-sm text-gray-600">
@@ -135,7 +135,7 @@ export default function WheelchairTaxiPage() {
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-3">The Factors that Make Perth Taxi Service a Superior Wheelchair Taxi Provider in Sydney</h2>
-          <p className="text-sm text-gray-600 mb-4">Though countless services make Perth Taxi Service a superior wheelchair taxi service provider in Sydney, let's glimpse through a few.</p>
+          <p className="text-sm text-gray-600 mb-4">Though countless services make Perth Taxi Service a superior wheelchair taxi service provider in Sydney, let&apos; s glimpse through a few.</p>
           <div className="flex flex-col gap-2 mb-6">
             {factors.map((f, i) => (
               <div key={i} className="flex items-start gap-2 text-sm text-gray-600">
@@ -146,7 +146,7 @@ export default function WheelchairTaxiPage() {
               </div>
             ))}
           </div>
-          <p className="text-sm text-gray-600 mb-5">All these aspects and Perth Taxi's dedication to customer service are a few factors that make us the top transportation service in the field. Since it is a medical appointment at the healthcare center, a meeting at a social gathering, a party, running errands in the city, or city touring, do not forget to dial Perth Taxi Service for exceptional wheelchair taxi services.</p>
+          <p className="text-sm text-gray-600 mb-5">All these aspects and Perth Taxi&apos; s dedication to customer service are a few factors that make us the top transportation service in the field. Since it is a medical appointment at the healthcare center, a meeting at a social gathering, a party, running errands in the city, or city touring, do not forget to dial Perth Taxi Service for exceptional wheelchair taxi services.</p>
           <div className="flex gap-3">
             <a href="#booknow" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">BOOK NOW</a>
             <a href="tel:1300216823" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">CALL US</a>

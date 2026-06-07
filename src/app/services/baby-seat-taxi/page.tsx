@@ -81,10 +81,10 @@ export default function BabySeatTaxiPage() {
           <div className="flex-1">
             <h2 className="text-lg font-bold text-gray-900 mb-3">Welcome To Baby Seat Taxi</h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Perth Taxi Service is one of Sydney's most renowned, family-friendly, safe baby seat transportation services. We understand the importance of baby safety and offer state-of-the-art safety-equipped baby taxis. Our safety features and lock systems ensure small babies, toddlers, and infants are assured of safety and comfort during the journey.
+              Perth Taxi Service is one of Sydney&apos; most renowned, family-friendly, safe baby seat transportation services. We understand the importance of baby safety and offer state-of-the-art safety-equipped baby taxis. Our safety features and lock systems ensure small babies, toddlers, and infants are assured of safety and comfort during the journey.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed">
-              Our drivers are experienced not only in driving but also in assisting babies and their parents. Handling the babies and seating them appropriately with safety locks are our drivers' duties. Our drivers are concerned about the family's well-being and ensure safe traveling with families. Always book Perth Taxi Service for all your safe travel needs with babies. Welcome to Perth Taxi Baby seat taxis for happy and safe travelling across Sydney. Welcome aboard to create beautiful memories with your young ones.
+              Our drivers are experienced not only in driving but also in assisting babies and their parents. Handling the babies and seating them appropriately with safety locks are our drivers&apos;  duties. Our drivers are concerned about the family&apos; s well-being and ensure safe traveling with families. Always book Perth Taxi Service for all your safe travel needs with babies. Welcome to Perth Taxi Baby seat taxis for happy and safe travelling across Sydney. Welcome aboard to create beautiful memories with your young ones.
             </p>
           </div>
           <div className="w-full md:w-[200px] flex-shrink-0">
@@ -109,7 +109,7 @@ export default function BabySeatTaxiPage() {
               Book baby seat taxi with Perth Taxi Service in advance for worry-free traveling with your babies. Booking taxis and saving for required future dates is necessary for medical appointments, airport transfers, special occasions, etc. Such appointments need punctuality and must always be on time. Book baby seat taxis and travel securely with your babies in such cases.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed mb-5">
-              Pre-booking a baby seat taxi is necessary as traveling needs punctuality. Make easy booking of baby seat taxi by moving to the website and providing all travel details or by calling Perth Taxi Services. Always ensure to request or mention a baby seat while booking taxis. By holding hands with us, parents can relax and travel as the baby's safety is assured. Remember to call Perth Taxi and book baby seat taxis immediately.
+              Pre-booking a baby seat taxi is necessary as traveling needs punctuality. Make easy booking of baby seat taxi by moving to the website and providing all travel details or by calling Perth Taxi Services. Always ensure to request or mention a baby seat while booking taxis. By holding hands with us, parents can relax and travel as the baby&apos; s safety is assured. Remember to call Perth Taxi and book baby seat taxis immediately.
             </p>
             <div className="flex gap-3">
               <a href="#booknow" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">BOOK NOW</a>
@@ -142,7 +142,7 @@ export default function BabySeatTaxiPage() {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-3 text-center">Book Your Trip With Us.</h2>
           <p className="text-sm text-gray-600 leading-relaxed text-center mb-5">
-            Customers looking for tourism across Sydney, appointments, airport transfers, wedding transfers, etc., must book a trip with Perth Taxi services for top-notch transportation. Our dedicated and professional drivers render safe and smooth travel security to passengers. Do not hesitate to book us if you're traveling with babies or disabled people, as we have specialized taxis for special people. Call us at 1300 158 060 for free baby seat taxis, or visit the Perth Taxi website to satisfy all your travel needs.
+            Customers looking for tourism across Sydney, appointments, airport transfers, wedding transfers, etc., must book a trip with Perth Taxi services for top-notch transportation. Our dedicated and professional drivers render safe and smooth travel security to passengers. Do not hesitate to book us if you&apos; re traveling with babies or disabled people, as we have specialized taxis for special people. Call us at 1300 158 060 for free baby seat taxis, or visit the Perth Taxi website to satisfy all your travel needs.
           </p>
           <div className="flex justify-center gap-3">
             <a href="#booknow" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">BOOK NOW</a>

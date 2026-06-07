@@ -12,7 +12,8 @@ export default function ContactPage() {
     message: "",
   });
 
-  const handle = (e) => setForm({ ...form, [e.target.name]: e.target.value });
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const handle = (e:any) => setForm({ ...form, [e.target.name]: e.target.value });
 
   return (
     <>
