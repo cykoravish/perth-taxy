@@ -194,13 +194,13 @@ export default function Navbar() {
           )}
           <li className="pt-2">
             <a
-              href="tel:0483960080"
+              href="tel:0412412961"
               className="flex items-center justify-center gap-2 bg-[#69727d] text-white font-semibold px-5 py-2.5 rounded text-sm"
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.39 21 3 13.61 3 4.5a1 1 0 011-1H7.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z" />
               </svg>
-              Call 0483 960 080
+              Call 0412 412 961
             </a>
           </li>
         </ul>

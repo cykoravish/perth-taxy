@@ -8,7 +8,7 @@ const fleetCategories = [
     cars: [
       {
         name: "4 Seater Sedan Tour",
-        image: "/images/fleet/sedan-1.webp",
+        image: "/images/fleet/sedan-1.jpg",
       },
       {
         name: "4 Seater Transfer Sydney",
@@ -89,7 +89,7 @@ export default function FleetSection() {
     <section className="bg-[#cce0ea] py-12 px-4 md:px-8 lg:px-16">
       <div className="max-w-5xl mx-auto">
         <h2 className="text-center text-xl md:text-2xl font-bold text-gray-900 mb-6">
-          Silver Taxi Maxi Sydney To Suburbs Book 1 - 12 Cabs
+           Perth Taxi To Suburbs Book 1 - 12 Cabs
         </h2>
 
         <div className="bg-white flex flex-col md:flex-row shadow-sm">

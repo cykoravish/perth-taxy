@@ -4,54 +4,57 @@ import { useState } from "react";
 
 const faqs = [
   {
-    question: "How do you book a perth Taxi service in Sydney?",
+    question: "How do you book a Perth Taxi service?",
     answer:
       "Give us your pickup location, destination, and desired pickup time.\nTell the operator if you need special assistance. The estimated fare, pickup time, and contact information should be confirmed.\nBooking confirmations can be sent via text or email. You can also book a Perth Taxi online. As with phone bookings, internet bookings require the same information.",
   },
   {
-    question: "Can you order a car seat for your child from perth Taxi service?",
+    question: "Can I request a baby seat when booking a Perth Taxi?",
     answer:
-      "Yes, perth Taxi Service Sydney offers baby seat options for families travelling with young children. Please mention this requirement when making your booking so we can arrange the appropriate vehicle.",
+      "Yes, baby seats can be arranged upon request. Please let us know during booking so we can provide a suitable vehicle for your family’s travel needs.",
   },
   {
-    question: "What perth Cab Service vehicles are available?",
+    question: "What vehicle options are available with Perth Taxi?",
     answer:
-      "We offer a range of vehicles including 4 Seater Sedans, Maxi 7 Seaters, Maxi 12 Seaters, and Premium Taxis to suit all group sizes and travel needs.",
+      "We offer a range of vehicles including 4 Seater Taxis, 6 Seater Taxis, 8 Seater Taxis, Maxi Taxis, and Wheelchair Accessible Taxis to suit all travel requirements.",
   },
   {
-    question: "How much is the perth taxi service from the Gold Coast to the airport?",
+    question: "How much does a Perth Taxi airport transfer cost?",
     answer:
-      "Pricing varies based on distance, vehicle type, and time of travel. Please contact us directly on 1300 216 823 for an accurate quote for your specific journey.",
+      "Pricing depends on the pickup location, destination, vehicle type, and travel time. Contact us for an accurate quote based on your journey requirements.",
   },
   {
-    question: "What is the difference between a perth Taxi and ordering a normal taxi?",
+    question:
+      "What is the difference between Perth Taxi and a regular taxi service?",
     answer:
-      "Perth Taxi Service offers a premium, pre-booked experience with professional drivers, fixed pricing, and a fleet of well-maintained vehicles — unlike standard taxis which are hailed on demand and may vary in quality.",
+      "Perth Taxi offers pre-booked transport with professional drivers, reliable pickups, clean vehicles, and excellent customer service. Unlike standard street-hailed taxis, you can schedule your journey in advance and choose the vehicle that best suits your needs.",
   },
   {
-    question: "How much more expensive is to Book Perth Taxi Service?",
+    question: "Are Perth Taxi fares affordable?",
     answer:
-      "Our rates are competitive and transparent. While premium services may cost slightly more than a standard taxi, the added comfort, reliability, and peace of mind make it excellent value.",
+      "Yes, Perth Taxi offers competitive and transparent pricing. Our fares are designed to provide excellent value while ensuring comfort, reliability, and professional service.",
   },
   {
-    question: "What types of cars can you expect when booking a Perth Taxi Service in Australia?",
+    question:
+      "What types of cars can you expect when booking a Perth Taxi Service?",
     answer:
       "You can expect modern, well-maintained vehicles including sedans, maxi cabs (7 and 12 seaters), and premium vehicles depending on your selection at the time of booking.",
   },
   {
-    question: "How do you organize a Perth Taxi Service from Airport to the City?",
+    question:
+      "How do you organize a Perth Taxi Service from Airport to the City?",
     answer:
       "Simply book in advance via our website or by calling us. Provide your flight details and our driver will track your flight and be ready to meet you upon arrival.",
   },
   {
-    question: "What are the Surge and Public Holiday rates for Perth Taxi Service?",
+    question: "Do Perth Taxi fares change on public holidays?",
     answer:
-      "Public holiday rates may apply on certain dates. Please contact us directly to confirm pricing for public holiday travel so there are no surprises.",
+      "Additional charges may apply during public holidays, special events, or peak travel periods. Please contact us before your trip for the most accurate fare estimate.",
   },
   {
-    question: "Can you recommend a good way to travel around Australia?",
+    question: "Why choose Perth Taxi for your travel needs?",
     answer:
-      "For Sydney and surrounding suburbs, Perth Taxi Service Sydney is your best bet for reliable, comfortable, and professional taxi service. We cover airports, CBD, and suburban areas.",
+      "Perth Taxi provides reliable airport transfers, local rides, corporate travel, event transfers, parcel delivery, and wheelchair-accessible transport. Our professional drivers and well-maintained vehicles ensure a safe and comfortable journey every time.",
   },
 ];
 

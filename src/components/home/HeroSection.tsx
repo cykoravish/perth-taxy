@@ -21,9 +21,9 @@ export default function HeroSection() {
         
         {/* Left: Hero Text */}
         <div className="text-white max-w-md">
-          <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-snug">
-           Perth Taxi Service
-          </h1>
+         <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-snug">
+  Perth Premium Taxi Cabs
+</h1>
           <p className="text-sm md:text-base text-gray-200 mb-6 leading-relaxed">
               Perth Taxi Service is Just a Call Away. Book Taxi To Have A Hassle Free Perth Ride.
           </p>
