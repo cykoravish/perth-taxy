@@ -56,7 +56,7 @@ export default function ContactPage() {
           >
             <img
              src="/images/about/about-team.webp"
-              alt="Silver Taxi Sydney"
+              alt="Silver Taxi Perth"
               className="w-full h-full object-cover object-top absolute inset-0"
               onError={(e) => {
                 e.currentTarget.src =

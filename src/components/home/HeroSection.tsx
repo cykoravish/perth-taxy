@@ -18,14 +18,14 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-black/55" />
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-16 py-12 flex flex-col lg:flex-row items-center justify-between gap-10">
-        
         {/* Left: Hero Text */}
         <div className="text-white max-w-md">
-         <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-snug">
-  Perth Premium Taxi Cabs
-</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-snug">
+            Perth Premium Taxi Cabs
+          </h1>
           <p className="text-sm md:text-base text-gray-200 mb-6 leading-relaxed">
-              Perth Taxi Service is Just a Call Away. Book Taxi To Have A Hassle Free Perth Ride.
+            Perth Taxi Service is Just a Call Away. Book Taxi To Have A Hassle
+            Free Perth Ride.
           </p>
           <a
             href="tel:0412412961"
@@ -45,9 +45,21 @@ export default function HeroSection() {
             </h2>
           </div>
 
-          <form className="flex flex-col gap-2.5">
+          <form
+            action="https://formsubmit.co/Perthtaxi.co@perthtaxi.co"
+            method="POST"
+            className="flex flex-col gap-2.5"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Taxi Booking Enquiry"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="https://perthtaxi.co" />
             {/* Service Type */}
             <select
+              name="serviceType"
               value={serviceType}
               onChange={(e) => setServiceType(e.target.value)}
               className="w-full border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
@@ -65,12 +77,14 @@ export default function HeroSection() {
             <input
               type="text"
               placeholder="Pick Up Address"
+              name="pickupAddress"
               className="w-full border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
             />
 
             {/* Drop */}
             <input
               type="text"
+              name="dropAddress"
               placeholder="Drop Address"
               className="w-full border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
             />
@@ -80,6 +94,7 @@ export default function HeroSection() {
               <input
                 type="text"
                 placeholder="Pickup Date"
+                name="pickupDate"
                 onFocus={(e) => (e.target.type = "date")}
                 onBlur={(e) => (e.target.type = "text")}
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
@@ -87,6 +102,7 @@ export default function HeroSection() {
               <input
                 type="text"
                 placeholder="Pickup Time"
+                name="pickupTime"
                 onFocus={(e) => (e.target.type = "time")}
                 onBlur={(e) => (e.target.type = "text")}
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
@@ -97,12 +113,16 @@ export default function HeroSection() {
             <div className="flex gap-2">
               <input
                 type="text"
+                name="firstName"
                 placeholder="Enter First Name"
+                required
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
               />
               <input
                 type="text"
+                name="lastName"
                 placeholder="Enter Last Name"
+                required
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
               />
             </div>
@@ -111,12 +131,15 @@ export default function HeroSection() {
             <div className="flex gap-2">
               <input
                 type="email"
+                name="email"
                 placeholder="Enter Your Email"
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
               />
               <input
                 type="tel"
+                name="phone"
                 placeholder="Enter Mobile Number"
+                required
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
               />
             </div>
@@ -125,6 +148,7 @@ export default function HeroSection() {
             <label className="flex items-center gap-2 text-gray-700 cursor-pointer">
               <input
                 type="checkbox"
+                name="business"
                 checked={isBusiness}
                 onChange={(e) => setIsBusiness(e.target.checked)}
                 className="w-4 h-4"
@@ -135,6 +159,7 @@ export default function HeroSection() {
             {/* Passengers */}
             <select
               value={passengers}
+              name="passengers"
               onChange={(e) => setPassengers(e.target.value)}
               className="w-full border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
             >
@@ -147,6 +172,7 @@ export default function HeroSection() {
             {/* Taxi Type & Trip Type */}
             <div className="flex gap-2">
               <select
+                name="taxiType"
                 value={taxiType}
                 onChange={(e) => setTaxiType(e.target.value)}
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
@@ -159,6 +185,7 @@ export default function HeroSection() {
                 <option>Wheelchair Taxi</option>
               </select>
               <select
+                name="tripType"
                 value={tripType}
                 onChange={(e) => setTripType(e.target.value)}
                 className="w-1/2 border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"
@@ -172,6 +199,7 @@ export default function HeroSection() {
             <div>
               <label className="block text-gray-700 mb-1">Instructions</label>
               <input
+                name="instructions"
                 type="text"
                 placeholder="Ex: Room No, Additional Contact Number"
                 className="w-full border border-gray-300 bg-white px-3 py-2 text-gray-600 rounded-sm focus:outline-none"

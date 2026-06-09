@@ -2,17 +2,17 @@
 export default function HappyCustomers() {
   const reviews = [
     {
-      text: "So far the best taxi service i have used in Sydney, would recommend to everyone who has or haven't used these silver service cabs/ taxi in Sydney City.",
+      text: "So far the best taxi service i have used in Perth, would recommend to everyone who has or haven't used these silver service cabs/ taxi in Perth City.",
       name: "Vanissa",
       avatar: "/images/reviews/review-1.webp",
     },
     {
-      text: "Professional, just relaxing from pick up to drop-off. Our driver, arrived ahead of time and was so helpful. highly Recommend taxi sydney , Great service.",
+      text: "Professional, just relaxing from pick up to drop-off. Our driver, arrived ahead of time and was so helpful. highly Recommend taxi Perth , Great service.",
       name: "George",
     avatar: "/images/reviews/review-2.webp",
     },
     {
-      text: "My colleagues at work recommended to use this silver taxi service for my work travel in Sydney for often very early and late night pick ups to airport. Exceptional service. Never delayed.",
+      text: "My colleagues at work recommended to use this silver taxi service for my work travel in Perth for often very early and late night pick ups to airport. Exceptional service. Never delayed.",
       name: "St Adams",
       avatar: "/images/reviews/review-3.webp",
     },

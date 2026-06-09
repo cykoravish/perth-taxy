@@ -35,9 +35,9 @@ export default function BabySeatTaxiPage() {
       <section className="py-12 px-4 md:px-16 bg-white">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8 items-start">
           <div className="flex-1">
-            <h2 className="text-lg font-bold text-gray-900 mb-3">Perth Taxi Service Sydney</h2>
+            <h2 className="text-lg font-bold text-gray-900 mb-3">Perth Taxi Service</h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
-              The plan of traveling with babies is nerve-wracking and filled with anxiety. Parents are worried about the safety of babies during transportation and, for the same reason, avoid traveling. The fact is that traveling cannot be avoided as parents need to travel for business or personal reasons. In that manner, Perth Taxi Services Sydney is a professional service that offers dedicated baby seat transfers.
+              The plan of traveling with babies is nerve-wracking and filled with anxiety. Parents are worried about the safety of babies during transportation and, for the same reason, avoid traveling. The fact is that traveling cannot be avoided as parents need to travel for business or personal reasons. In that manner, Perth Taxi Services is a professional service that offers dedicated baby seat transfers.
             </p>
             <div className="flex gap-3">
               <a href="#booknow" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">BOOK NOW</a>
@@ -58,7 +58,7 @@ export default function BabySeatTaxiPage() {
           <div className="flex-1">
             <h2 className="text-lg font-bold text-gray-900 mb-3">We provide up to 2 Free Baby Seats.</h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Perth Taxi is a prestigious taxi service in Sydney that provides family-friendly transportation services with free baby seat transfers. Such thoughtful service portrays their intention toward baby safety and security during travel.
+              Perth Taxi is a prestigious taxi service in Perth that provides family-friendly transportation services with free baby seat transfers. Such thoughtful service portrays their intention toward baby safety and security during travel.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
               Perth Taxi are equipped with secured and certified baby seats and ensure that the youngest traveler travels safely and comfortably. We have age-appropriate seats such as baby seats, baby capsules, and booster seats for the safe traveling of babies of various ages.
@@ -81,10 +81,10 @@ export default function BabySeatTaxiPage() {
           <div className="flex-1">
             <h2 className="text-lg font-bold text-gray-900 mb-3">Welcome To Baby Seat Taxi</h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Perth Taxi Service is one of Sydney&apos; most renowned, family-friendly, safe baby seat transportation services. We understand the importance of baby safety and offer state-of-the-art safety-equipped baby taxis. Our safety features and lock systems ensure small babies, toddlers, and infants are assured of safety and comfort during the journey.
+              Perth Taxi Service is one of the most renowned, family-friendly, safe baby seat transportation services. We understand the importance of baby safety and offer state-of-the-art safety-equipped baby taxis. Our safety features and lock systems ensure small babies, toddlers, and infants are assured of safety and comfort during the journey.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed">
-              Our drivers are experienced not only in driving but also in assisting babies and their parents. Handling the babies and seating them appropriately with safety locks are our drivers&apos;  duties. Our drivers are concerned about the family&apos; s well-being and ensure safe traveling with families. Always book Perth Taxi Service for all your safe travel needs with babies. Welcome to Perth Taxi Baby seat taxis for happy and safe travelling across Sydney. Welcome aboard to create beautiful memories with your young ones.
+              Our drivers are experienced not only in driving but also in assisting babies and their parents. Handling the babies and seating them appropriately with safety locks are our drivers&apos;  duties. Our drivers are concerned about the family&apos; s well-being and ensure safe traveling with families. Always book Perth Taxi Service for all your safe travel needs with babies. Welcome to Perth Taxi Baby seat taxis for happy and safe travelling across Perth. Welcome aboard to create beautiful memories with your young ones.
             </p>
           </div>
           <div className="w-full md:w-[200px] flex-shrink-0">
@@ -123,7 +123,7 @@ export default function BabySeatTaxiPage() {
       <section className="py-10 px-4 md:px-16 bg-white">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-2 text-center">Why Choose Perth Taxi Service.</h2>
-          <p className="text-sm text-gray-500 text-center mb-6">There are compelling reasons that make Perth Taxi Service the ultimate taxi service in Sydney.</p>
+          <p className="text-sm text-gray-500 text-center mb-6">There are compelling reasons that make Perth Taxi Service the ultimate taxi service in Perth.</p>
           <div className="flex flex-col gap-3">
             {whyList.map((w) => (
               <div key={w.title} className="flex items-start gap-2 text-sm text-gray-600">
@@ -142,7 +142,7 @@ export default function BabySeatTaxiPage() {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-3 text-center">Book Your Trip With Us.</h2>
           <p className="text-sm text-gray-600 leading-relaxed text-center mb-5">
-            Customers looking for tourism across Sydney, appointments, airport transfers, wedding transfers, etc., must book a trip with Perth Taxi services for top-notch transportation. Our dedicated and professional drivers render safe and smooth travel security to passengers. Do not hesitate to book us if you&apos; re traveling with babies or disabled people, as we have specialized taxis for special people. Call us at 1300 158 060 for free baby seat taxis, or visit the Perth Taxi website to satisfy all your travel needs.
+            Customers looking for tourism across Perth, appointments, airport transfers, wedding transfers, etc., must book a trip with Perth Taxi services for top-notch transportation. Our dedicated and professional drivers render safe and smooth travel security to passengers. Do not hesitate to book us if you&apos; re traveling with babies or disabled people, as we have specialized taxis for special people. Call us at 1300 158 060 for free baby seat taxis, or visit the Perth Taxi website to satisfy all your travel needs.
           </p>
           <div className="flex justify-center gap-3">
             <a href="#booknow" className="bg-[#3d3d3d] hover:bg-[#555] text-white text-sm font-semibold px-6 py-2.5 transition-colors">BOOK NOW</a>

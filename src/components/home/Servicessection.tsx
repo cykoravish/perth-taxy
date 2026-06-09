@@ -8,21 +8,21 @@ const services = [
     title: "Airport Transportation",
     image: "/images/services/hero-airport.webp",
     description:
-      "Airport transportation can be a hassle, but with Perth Taxi Service, it becomes a luxurious experience. We are of the opinion that the desire to travel can strike at any moment and for any reason, which is why we offer our Airport Transfer Service throughout Sydney around the clock, twenty-four hours a day, seven days a week. Say goodbye to the stress and frustration of airport transportation and book your Perth Taxi Service today.",
+      "Airport transportation can be a hassle, but with Perth Taxi Service, it becomes a luxurious experience. We are of the opinion that the desire to travel can strike at any moment and for any reason, which is why we offer our Airport Transfer Service throughout Perth around the clock, twenty-four hours a day, seven days a week. Say goodbye to the stress and frustration of airport transportation and book your Perth Taxi Service today.",
   },
   {
     label: "Local\nExpertise",
     title: "Local Expertise",
     image: "/images/services/local.webp",
     description:
-      "We know how tedious it is to sit for long journeys, hence we have got you our friendly drivers who are no stranger to any of the local streets of Sydney. They know when to choose which route to quickly drop you at your destination without keeping you much awaited. Our Drivers (Local Expertise) are what set us apart from other competitors in this field.",
+      "We know how tedious it is to sit for long journeys, hence we have got you our friendly drivers who are no stranger to any of the local streets of Perth. They know when to choose which route to quickly drop you at your destination without keeping you much awaited. Our Drivers (Local Expertise) are what set us apart from other competitors in this field.",
   },
   {
     label: "General\nTransfers",
     title: "General Transfers",
     image: "/images/services/general.webp",
     description:
-      "Perth Taxi Service can be booked for any kind of transfer be it heading out to market, or a city tour we are all there to serve you in an exceptional manner. You can hire us to travel anywhere around Sydney anytime you wish. Just give us a call or drop an email with all your trip details.",
+      "Perth Taxi Service can be booked for any kind of transfer be it heading out to market, or a city tour we are all there to serve you in an exceptional manner. You can hire us to travel anywhere around Perth anytime you wish. Just give us a call or drop an email with all your trip details.",
   },
   {
     label: "Regular\nPickups",

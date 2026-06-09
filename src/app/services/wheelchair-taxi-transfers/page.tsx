@@ -40,9 +40,9 @@ style={{ backgroundImage: "url('/images/services/hero-wheelchair.webp')" }}     
       <section className="py-12 px-4 md:px-16 bg-white">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8 items-start">
           <div className="flex-1">
-            <h2 className="text-lg font-bold text-gray-900 mb-3">Welcome to Perth Taxi Service - Wheelchair Accessible Taxi Service In Sydney.</h2>
+            <h2 className="text-lg font-bold text-gray-900 mb-3">Welcome to Perth Taxi Service - Wheelchair Accessible Taxi Service In Perth.</h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Our heart is filled with excitement and happiness when traveling plans are made as we explore new locations, make new friends, and gather memories. However, people with disabilities also need to travel for fun and the relaxing process. It is said that communication skills, social skills, and self-esteem improve when disabled people travel. In that manner, transportation for disabled people has become simple with Perth Taxi Service Sydney. The wheelchair-accessible taxis of Perth Taxi service in Sydney is a tremendous option for disabled individual to travel across Sydney.
+              Our heart is filled with excitement and happiness when traveling plans are made as we explore new locations, make new friends, and gather memories. However, people with disabilities also need to travel for fun and the relaxing process. It is said that communication skills, social skills, and self-esteem improve when disabled people travel. In that manner, transportation for disabled people has become simple with Perth Taxi Service Perth. The wheelchair-accessible taxis of Perth Taxi service in Perth is a tremendous option for disabled individual to travel across Perth.
             </p>
           </div>
           <div className="w-full md:w-[260px] flex-shrink-0">
@@ -57,12 +57,12 @@ style={{ backgroundImage: "url('/images/services/hero-wheelchair.webp')" }}     
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8 items-start">
           <div className="flex-1">
-            <h2 className="text-lg font-bold text-gray-900 mb-3">Perth Taxi Provides Best Wheelchair Taxi Service In Sydney.</h2>
+            <h2 className="text-lg font-bold text-gray-900 mb-3">Perth Taxi Provides Best Wheelchair Taxi Service In Perth.</h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
               A successful taxi service is one that makes taxi services accessible to all. In that manner, disabled people participate in tourism and satisfy all their travel needs with the support of Perth Taxi Service. Perth Taxi Service stands out for its steady commitment to accessibility and service.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed">
-              These are specially designed vehicles attached with advanced locking systems for wheelchairs for safe and comfortable transportation of disabled people. Our services offer a sense of independence and empowerment to disabled individuals as they can satisfy all their travel needs, such as medical appointments, getting across Sydney, airport transfers, attending weddings, social gatherings, etc. Hence, Perth Taxi Service stands with pride as the best wheelchair cab service in Sydney.
+              These are specially designed vehicles attached with advanced locking systems for wheelchairs for safe and comfortable transportation of disabled people. Our services offer a sense of independence and empowerment to disabled individuals as they can satisfy all their travel needs, such as medical appointments, getting across Perth, airport transfers, attending weddings, social gatherings, etc. Hence, Perth Taxi Service stands with pride as the best wheelchair cab service in Perth.
             </p>
           </div>
           {/* Wheelchair type card */}
@@ -112,13 +112,13 @@ style={{ backgroundImage: "url('/images/services/hero-wheelchair.webp')" }}     
         </div>
       </section>
 
-      {/* Best in Sydney + Friendly */}
+      {/* Best in Perth + Friendly */}
       <section className="py-10 px-4 md:px-16 bg-white">
         <div className="max-w-5xl mx-auto flex flex-col gap-8">
           <div>
-            <h2 className="text-lg font-bold text-gray-900 mb-3">Best Wheelchair Taxi In Sydney.</h2>
+            <h2 className="text-lg font-bold text-gray-900 mb-3">Best Wheelchair Taxi In Perth.</h2>
             <p className="text-sm text-gray-600 leading-relaxed">
-              The best wheelchair taxi is one that is more than a transportation service. In that way, Perth Taxi Sydney services have a team of professionals who are supportive and friendly to disabled passengers. The drivers are compassionate and greet the customers with a smile. They take complete responsibility for disabled passengers and help them in every travel step. Apart from personalised assistance, our taxis offer the best safety features for travelers. With such amazing features, disabled individuals feel a sense of independence and pride to travel around the city for their needs.
+              The best wheelchair taxi is one that is more than a transportation service. In that way, Perth Taxi Perth services have a team of professionals who are supportive and friendly to disabled passengers. The drivers are compassionate and greet the customers with a smile. They take complete responsibility for disabled passengers and help them in every travel step. Apart from personalised assistance, our taxis offer the best safety features for travelers. With such amazing features, disabled individuals feel a sense of independence and pride to travel around the city for their needs.
             </p>
           </div>
           <div>
@@ -133,8 +133,8 @@ style={{ backgroundImage: "url('/images/services/hero-wheelchair.webp')" }}     
       {/* Factors */}
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-lg font-bold text-gray-900 mb-3">The Factors that Make Perth Taxi Service a Superior Wheelchair Taxi Provider in Sydney</h2>
-          <p className="text-sm text-gray-600 mb-4">Though countless services make Perth Taxi Service a superior wheelchair taxi service provider in Sydney, let&apos; s glimpse through a few.</p>
+          <h2 className="text-lg font-bold text-gray-900 mb-3">The Factors that Make Perth Taxi Service a Superior Wheelchair Taxi Provider in Perth</h2>
+          <p className="text-sm text-gray-600 mb-4">Though countless services make Perth Taxi Service a superior wheelchair taxi service provider in Perth, let&apos; s glimpse through a few.</p>
           <div className="flex flex-col gap-2 mb-6">
             {factors.map((f, i) => (
               <div key={i} className="flex items-start gap-2 text-sm text-gray-600">

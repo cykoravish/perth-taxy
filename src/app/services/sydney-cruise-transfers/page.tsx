@@ -24,16 +24,16 @@ export default function CruiseTransfersPage() {
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8 items-start">
           <div className="flex-1">
             <h2 className="text-lg font-bold text-gray-900 mb-3">
-              Sydney Cruise Terminal Transfers with Perth Taxi
+              Perth Cruise Terminal Transfers with Perth Taxi
             </h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Are you tired of searching for a reliable Taxi to or from Sydney
+              Are you tired of searching for a reliable Taxi to or from Perth
               Cruise terminal? No need to search any further! We at Perth Taxi
-              Service – Sydney Cruise Transfers are aware of the challenges
+              Service – Perth Cruise Transfers are aware of the challenges
               involved in arranging smooth transfers for your cruise vacation.
-              We can assist you with embarking or disembarking at the Sydney
-              Cruise Port including International Cruise Terminal Sydney, the
-              Sydney White Bay Cruise Terminal, or Circular Quay Cruise
+              We can assist you with embarking or disembarking at the Perth
+              Cruise Port including International Cruise Terminal Perth, the
+              Perth White Bay Cruise Terminal, or Circular Quay Cruise
               Terminal.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed mb-5">
@@ -88,15 +88,15 @@ export default function CruiseTransfersPage() {
           </div>
           <div className="flex-1">
             <h2 className="text-lg font-bold text-gray-900 mb-3">
-              Book Taxi for Sydney White Bay Cruise Terminal
+              Book Taxi for Perth White Bay Cruise Terminal
             </h2>
             <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              With Perth Taxi Service, scheduling a cab for your Sydney cruise
+              With Perth Taxi Service, scheduling a cab for your Perth cruise
               terminal transfer is simple. Visiting our website to make a
               reservation is simple. Choose your selected cab, provide your
               information, and choose the transfer date and time. Our system
               will offer you a quick quote, and you can confirm your ride with
-              just a few clicks to visit Cruise Port Sydney Australia.
+              just a few clicks to visit Cruise Port Perth Australia.
             </p>
             <p className="text-sm text-gray-600 leading-relaxed">
               With our dependable and courteous taxi services, you can wave
@@ -128,7 +128,7 @@ export default function CruiseTransfersPage() {
             Allow Perth Taxi Service to enhance your cruise experience as you
             set off on your journey by providing dependable and prompt services.
             We take pride in providing our customers with the best possible
-            Cruise Ship Terminal Sydney transfers in every way. Reliability and
+            Cruise Ship Terminal Perth transfers in every way. Reliability and
             customer care go hand in hand, so relax and enjoy the peace of a
             well-run ride. Do choose us and make your cruise transfer at
             Circular Quay a hassle-free and unforgettable part of your entire
@@ -141,10 +141,10 @@ export default function CruiseTransfersPage() {
       <section className="py-10 px-4 md:px-16 bg-[#f9f9f9]">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-lg font-bold text-gray-900 mb-3 text-center">
-            Affordable Transfers for Sydney Cruise Port
+            Affordable Transfers for Perth Cruise Port
           </h2>
           <p className="text-sm text-gray-600 leading-relaxed mb-3 text-center">
-            Taking a cruise from Cruise Ship Terminal Sydney should be an
+            Taking a cruise from Cruise Ship Terminal Perth should be an
             enjoyable experience, and at Perth Taxi Service, we work hard to
             make sure that your trip is both reasonably priced and satisfying.
             Our dedication is to offer affordable, first-rate transport services
@@ -178,12 +178,12 @@ export default function CruiseTransfersPage() {
       <section className="py-10 px-4 md:px-16 bg-white">
         <div className="max-w-5xl mx-auto border border-gray-200 p-6">
           <h2 className="text-lg font-bold text-gray-900 mb-3 text-center">
-            International Cruise Terminal Sydney
+            International Cruise Terminal Perth
           </h2>
           <p className="text-sm text-gray-600 leading-relaxed mb-3 text-center">
-            The International Cruise Terminal Sydney invites travellers to set
+            The International Cruise Terminal Perth invites travellers to set
             off on international ships, serving as a doorway to a world of
-            marine discovery. Situated within Sydney&apos; s dynamic urban
+            marine discovery. Situated within Perth&apos; s dynamic urban
             landscape, this terminal serves as a thriving centre for global
             cruise operations, housing a wide range of cruise lines prepared to
             take passengers to far-off places.
@@ -192,7 +192,7 @@ export default function CruiseTransfersPage() {
             When it comes to the complex work of planning transportation for
             international cruise departures and arrivals, Perth Taxi Service
             emerges as a reliable partner for a stress-free trip. Our services
-            available at Cruise Port Sydney Australia guarantee that guests will
+            available at Cruise Port Perth Australia guarantee that guests will
             experience dependability, expertise, and a dash of elegance from the
             minute they land. So, book your taxi now!
           </p>

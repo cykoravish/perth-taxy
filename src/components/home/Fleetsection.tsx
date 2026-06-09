@@ -4,70 +4,70 @@ import { useState } from "react";
 
 const fleetCategories = [
   {
-    label: "4 Seater Sedan",
+    label: "4 Seater Taxi",
     cars: [
       {
-        name: "4 Seater Sedan Tour",
+        name: "4 Seater Taxi",
         image: "/images/fleet/sedan-1.jpg",
       },
       {
-        name: "4 Seater Transfer Sydney",
-        image: "/images/fleet/sedan-2.webp",
+        name: "Airport Transfer",
+        image: "/images/fleet/sedan-2.jpg",
       },
       {
-        name: "4 Seater Car Sydney",
-        image: "/images/fleet/sedan-3.webp",
-      },
-    ],
-  },
-  {
-    label: "Maxi 7 Seater",
-    cars: [
-      {
-        name: "Maxi 7 Seater Tour",
-        image: "/images/fleet/maxi7-1.webp",
-      },
-      {
-        name: "Maxi 7 Seater Transfer",
-        image: "/images/fleet/maxi7-2.webp",
-      },
-      {
-        name: "Maxi 7 Seater Sydney",
-        image: "/images/fleet/maxi7-3.webp",
+        name: "Local Transfer",
+        image: "/images/fleet/sedan-3.jpg",
       },
     ],
   },
   {
-    label: "Maxi 12 Seater",
+    label: "6 Seater Taxi",
     cars: [
       {
-        name: "Maxi 12 Seater Tour",
-        image: "/images/fleet/maxi12-1.webp",
+        name: "6 Seater Taxi",
+        image: "/images/fleet/maxi7-1.jpg",
       },
       {
-        name: "Maxi 12 Seater Transfer",
-        image: "/images/fleet/maxi12-2.webp",
+        name: "Family Transfer",
+        image: "/images/fleet/maxi7-2.jpg",
       },
       {
-        name: "Maxi 12 Seater Sydney",
-        image: "/images/fleet/maxi12-3.webp",
+        name: "Group Transfer",
+        image: "/images/fleet/maxi7-3.jpg",
       },
     ],
   },
   {
-    label: "Premium Taxis",
+    label: "8 Seater Taxi",
     cars: [
       {
-        name: "Premium Sedan Tour",
-        image: "/images/fleet/premium-1.webp",
+        name: "8 Seater Taxi",
+        image: "/images/fleet/maxi12-1.jpg",
       },
       {
-        name: "Premium Transfer Sydney",
-        image: "/images/fleet/premium-2.webp",
+        name: "Event Transfer",
+        image: "/images/fleet/maxi12-2.jpg",
       },
       {
-        name: "Premium Car Sydney",
-        image: "/images/fleet/premium-3.webp",
+        name: "Airport Pickup",
+        image: "/images/fleet/maxi12-3.jpg",
+      },
+    ],
+  },
+  {
+    label: "Maxi Taxi",
+    cars: [
+      {
+        name: "Maxi Taxi",
+        image: "/images/fleet/premium-1.jpg",
+      },
+      {
+        name: "Corporate Transfer",
+        image: "/images/fleet/premium-2.jpg",
+      },
+      {
+        name: "Long Distance Transfer",
+        image: "/images/fleet/premium-3.jpg",
       },
     ],
   },
@@ -89,7 +89,7 @@ export default function FleetSection() {
     <section className="bg-[#cce0ea] py-12 px-4 md:px-8 lg:px-16">
       <div className="max-w-5xl mx-auto">
         <h2 className="text-center text-xl md:text-2xl font-bold text-gray-900 mb-6">
-           Perth Taxi To Suburbs Book 1 - 12 Cabs
+          Perth Taxi To Suburbs Book 1 - 12 Cabs
         </h2>
 
         <div className="bg-white flex flex-col md:flex-row shadow-sm">
